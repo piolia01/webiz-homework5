@@ -1,0 +1,35 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+    font-family: 'Outfit', sans-serif;
+    background-color: #D6E2F0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 1024px;
+    width: 1440px;
+    padding: 20px;
+}
+
+.card {
+    background-color: #FFFFFF; 
+    box-shadow: 0 5px 7px 0 #000000; 
+    width: 315px;
+    min-height: 484px;  
+    padding: 16px;
+    border-radius: 15px;
+    text-align: center; 
+    display: flex;
+    flex-direction: column;
+}
+
+.qr-image {
+    width: 280px;
+    height: 280px;
+    border-radius: 15px;
+    margin-bottom: 18px;
+}
